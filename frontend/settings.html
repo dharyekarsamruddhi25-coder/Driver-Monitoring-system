@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Safe Drive Alert System</h1>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="monitoring.html">Monitoring</a>
+        <a href="history.html">History</a>
+        <a href="settings.html" class="active">Settings</a>
+    </nav>
+
+    <main>
+        <section class="settings-section" data-aos="fade-up">
+            <h2 class="section-title">Settings</h2>
+            <p class="section-description">Configure system parameters and preferences</p>
+
+            <div class="settings-grid" data-aos="fade-up">
+                <div class="setting-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Speed Limits</h3>
+                    <div class="setting-item">
+                        <label for="speedLimit">
+                            Speed Limit (km/h):
+                            <span class="setting-value" id="speedLimitDisplay">60</span>
+                        </label>
+                        <input type="range" id="speedLimit" min="30" max="120" value="60" step="5">
+                        <div class="range-labels">
+                            <span>30</span>
+                            <span>120</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="setting-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Alert Preferences</h3>
+                    <div class="setting-item">
+                        <label>
+                            <input type="checkbox" id="enableSound" checked>
+                            Enable Sound Alerts
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label>
+                            <input type="checkbox" id="enableVisual" checked>
+                            Enable Visual Alerts
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label>
+                            <input type="checkbox" id="enableNotifications" checked>
+                            Enable Browser Notifications
+                        </label>
+                    </div>
+                </div>
+
+                <div class="setting-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Monitoring Sensitivity</h3>
+                    <div class="setting-item">
+                        <label for="drowsinessSensitivity">
+                            Drowsiness Sensitivity:
+                            <span class="setting-value" id="drowsinessDisplay">Medium</span>
+                        </label>
+                        <input type="range" id="drowsinessSensitivity" min="1" max="5" value="3">
+                        <div class="range-labels">
+                            <span>Low</span>
+                            <span>High</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="setting-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Data Management</h3>
+                    <div class="setting-item">
+                        <label for="historyRetention">
+                            History Retention (days):
+                            <span class="setting-value" id="retentionDisplay">30</span>
+                        </label>
+                        <input type="range" id="historyRetention" min="7" max="365" value="30" step="7">
+                    </div>
+                    <button onclick="clearAllData()" class="danger-button">Clear All Data</button>
+                </div>
+            </div>
+
+            <div class="settings-actions" data-aos="fade-up">
+                <button onclick="saveSettings()" class="save-button">Save Settings</button>
+                <button onclick="resetSettings()" class="reset-button">Reset to Default</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Academic Project | Safe Drive Alert System</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/settings.js"></script>
+</body>
+</html>

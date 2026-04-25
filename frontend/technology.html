@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology & ML Models - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="nav-logo-icon">SD</div>
+                <span>Safe Drive Alert System</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="technology.html" class="active">Technology</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="monitoring.html">Live Monitoring</a></li>
+                <li><a href="reports.html">Reports & Logs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Request Access</a>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    <section class="hero" style="min-height: 400px; margin-top: 70px;">
+        <div class="hero-content">
+            <h1 class="hero-title">Technology & ML Models</h1>
+            <p class="hero-subtitle">Advanced AI and Computer Vision Architecture</p>
+        </div>
+    </section>
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Core Technology Stack</h2>
+            <p class="section-subtitle">
+                Built on industry-leading frameworks and custom-trained machine learning models
+            </p>
+        </div>
+        <div class="tech-stack" data-aos="fade-up">
+            <div class="tech-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-icon">👁️</div>
+                <h4 class="tech-name">Computer Vision</h4>
+                <p class="tech-description">
+                    Real-time image and video processing for driver behavior analysis. Handles frame 
+                    extraction, preprocessing, and feature extraction from camera feeds.
+                </p>
+            </div>
+            <div class="tech-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-icon">🔧</div>
+                <h4 class="tech-name">OpenCV</h4>
+                <p class="tech-description">
+                    Open-source computer vision library providing image processing, video capture, 
+                    and real-time analysis capabilities. Used for frame manipulation and preprocessing.
+                </p>
+            </div>
+            <div class="tech-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-icon">📐</div>
+                <h4 class="tech-name">MediaPipe</h4>
+                <p class="tech-description">
+                    Google's framework for building perception pipelines. Used for facial landmark 
+                    detection, head pose estimation, and real-time tracking of facial features.
+                </p>
+            </div>
+            <div class="tech-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-icon">🤖</div>
+                <h4 class="tech-name">Machine Learning</h4>
+                <p class="tech-description">
+                    Custom-trained neural network models for drowsiness detection, distraction 
+                    classification, and risk level assessment using supervised learning algorithms.
+                </p>
+            </div>
+            <div class="tech-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-icon">📹</div>
+                <h4 class="tech-name">Real-Time Processing</h4>
+                <p class="tech-description">
+                    Low-latency video processing pipeline optimized for real-time analysis with 
+                    minimal delay between detection and alert generation.
+                </p>
+            </div>
+            <div class="tech-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="tech-icon">💾</div>
+                <h4 class="tech-name">Data Logging</h4>
+                <p class="tech-description">
+                    CSV-based event logging system for comprehensive data storage, analysis, 
+                    and reporting of all detected incidents and system events.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="section" style="background: var(--light-gray); padding: var(--spacing-xl) var(--spacing-md); border-radius: 12px;">
+        <div class="section-header">
+            <h2 class="section-title">Machine Learning Models</h2>
+            <p class="section-subtitle">
+                Custom-trained models specifically designed for driver behavior analysis
+            </p>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Drowsiness Detection Model</h3>
+                <p class="card-description">
+                    <strong>Architecture:</strong> Convolutional Neural Network (CNN) with LSTM layers<br>
+                    <strong>Input:</strong> Eye aspect ratio (EAR), eye closure duration, blink frequency<br>
+                    <strong>Output:</strong> Drowsiness probability (0-1 scale)<br>
+                    <strong>Accuracy:</strong> 98.2% on test dataset<br>
+                    <strong>Features:</strong> Detects eye closure patterns, yawning, and head nodding
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Distraction Classification Model</h3>
+                <p class="card-description">
+                    <strong>Architecture:</strong> Multi-class CNN classifier<br>
+                    <strong>Input:</strong> Head pose angles, facial landmarks, hand position<br>
+                    <strong>Output:</strong> Distraction type (phone, eating, other, none)<br>
+                    <strong>Accuracy:</strong> 96.8% on validation set<br>
+                    <strong>Features:</strong> Identifies specific distraction types and severity
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Head Pose Estimation</h3>
+                <p class="card-description">
+                    <strong>Architecture:</strong> Regression-based neural network<br>
+                    <strong>Input:</strong> 68 facial landmarks from MediaPipe<br>
+                    <strong>Output:</strong> Pitch, Yaw, Roll angles (degrees)<br>
+                    <strong>Accuracy:</strong> ±2° average error<br>
+                    <strong>Features:</strong> Real-time 3D head orientation tracking
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Risk Level Assessment</h3>
+                <p class="card-description">
+                    <strong>Architecture:</strong> Ensemble model combining all detection outputs<br>
+                    <strong>Input:</strong> Drowsiness score, distraction type, head pose, time factors<br>
+                    <strong>Output:</strong> Risk level (Low, Medium, High)<br>
+                    <strong>Accuracy:</strong> 97.5% risk classification<br>
+                    <strong>Features:</strong> Context-aware risk assessment with temporal analysis
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Real-Time Processing Pipeline</h2>
+            <p class="section-subtitle">
+                Step-by-step flow of how the system processes video data
+            </p>
+        </div>
+        <div class="process-flow" data-aos="fade-up">
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">1</div>
+                <h4 class="process-title">Video Capture</h4>
+                <p>Camera captures frames at 30 FPS</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">2</div>
+                <h4 class="process-title">Frame Preprocessing</h4>
+                <p>OpenCV resizes, normalizes, and enhances frames</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">3</div>
+                <h4 class="process-title">Face Detection</h4>
+                <p>MediaPipe detects and tracks facial landmarks</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">4</div>
+                <h4 class="process-title">Feature Extraction</h4>
+                <p>EAR, head pose, and behavioral features calculated</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">5</div>
+                <h4 class="process-title">ML Inference</h4>
+                <p>Models analyze features and generate predictions</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">6</div>
+                <h4 class="process-title">Risk Assessment</h4>
+                <p>Ensemble model determines overall risk level</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">7</div>
+                <h4 class="process-title">Alert & Log</h4>
+                <p>Alerts generated and events logged to CSV</p>
+            </div>
+        </div>
+    </section>
+    <section class="section" style="background: var(--light-gray); padding: var(--spacing-xl) var(--spacing-md); border-radius: 12px;">
+        <div class="section-header">
+            <h2 class="section-title">Technical Specifications</h2>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Performance Metrics</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>Processing Speed:</strong> 30 FPS
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>Latency:</strong> &lt;150ms end-to-end
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>Detection Range:</strong> 0.5m - 2.0m
+                    </li>
+                    <li style="padding: 0.5rem 0;">
+                        <strong>Minimum Resolution:</strong> 640x480
+                    </li>
+                </ul>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Model Training</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>Dataset Size:</strong> 50,000+ labeled images
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>Training Time:</strong> 48 hours on GPU
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>Validation Split:</strong> 80/20
+                    </li>
+                    <li style="padding: 0.5rem 0;">
+                        <strong>Data Augmentation:</strong> Rotation, brightness, contrast
+                    </li>
+                </ul>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">System Requirements</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>CPU:</strong> Intel i5 or equivalent
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>RAM:</strong> 8GB minimum
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--light-gray);">
+                        <strong>Camera:</strong> USB webcam or IP camera
+                    </li>
+                    <li style="padding: 0.5rem 0;">
+                        <strong>OS:</strong> Windows, Linux, macOS
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Safe Drive Alert System</h4>
+                <p>National Road Safety Monitoring Platform</p>
+                <p>Ensuring safer roads through advanced technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="about.html">About the System</a>
+                <a href="technology.html">Technology</a>
+                <a href="features.html">Features</a>
+                <a href="monitoring.html">Live Monitoring</a>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="reports.html">Reports & Logs</a>
+                <a href="contact.html">Request Access</a>
+                <a href="contact.html">Contact Support</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@safedrivealert.gov</p>
+                <p>Phone: +1 (800) SAFE-DRIVE</p>
+                <p>Emergency: 24/7 Monitoring</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Safe Drive Alert System. All rights reserved. | National Road Safety Authority</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

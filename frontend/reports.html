@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports & Logs - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="nav-logo-icon">SD</div>
+                <span>Safe Drive Alert System</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="technology.html">Technology</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="monitoring.html">Live Monitoring</a></li>
+                <li><a href="reports.html" class="active">Reports & Logs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Request Access</a>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 300px; margin-top: 70px;">
+        <div class="hero-content">
+            <h1 class="hero-title">Reports & Logs</h1>
+            <p class="hero-subtitle">Comprehensive Event History and Analytics</p>
+        </div>
+    </section>
+
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Event Logs</h2>
+            <p class="section-subtitle">Detailed records of all detected events and incidents</p>
+        </div>
+        <div class="card" style="margin-bottom: var(--spacing-md);">
+            <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap; align-items: center;">
+                <div class="form-group" style="flex: 1; min-width: 200px;">
+                    <label class="form-label">Date Range</label>
+                    <input type="date" class="form-input" id="startDate">
+                </div>
+                <div class="form-group" style="flex: 1; min-width: 200px;">
+                    <label class="form-label">To</label>
+                    <input type="date" class="form-input" id="endDate">
+                </div>
+                <div class="form-group" style="flex: 1; min-width: 200px;">
+                    <label class="form-label">Risk Level</label>
+                    <select class="form-select" id="riskFilter">
+                        <option value="all">All Levels</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                <div class="form-group" style="flex: 1; min-width: 200px;">
+                    <label class="form-label">Event Type</label>
+                    <select class="form-select" id="eventFilter">
+                        <option value="all">All Events</option>
+                        <option value="drowsiness">Drowsiness</option>
+                        <option value="distraction">Distraction</option>
+                        <option value="head_pose">Head Pose</option>
+                    </select>
+                </div>
+                <div style="display: flex; gap: var(--spacing-sm); align-items: flex-end;">
+                    <button class="btn btn-primary" onclick="filterLogs()">Apply Filters</button>
+                    <button class="btn btn-secondary" onclick="exportLogs()">Export CSV</button>
+                </div>
+            </div>
+        </div>
+        <div class="dashboard-grid" style="margin-bottom: var(--spacing-lg);">
+            <div class="dashboard-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="dashboard-label">Total Events</div>
+                <div class="dashboard-value" id="totalEvents">0</div>
+                <div class="dashboard-status status-safe">All Time</div>
+            </div>
+            <div class="dashboard-card warning" data-aos="fade-up" data-aos-delay="200">
+                <div class="dashboard-label">Medium Risk</div>
+                <div class="dashboard-value" id="mediumRisk">0</div>
+                <div class="dashboard-status status-warning">Events</div>
+            </div>
+            <div class="dashboard-card danger" data-aos="fade-up" data-aos-delay="300">
+                <div class="dashboard-label">High Risk</div>
+                <div class="dashboard-value" id="highRisk">0</div>
+                <div class="dashboard-status status-danger">Events</div>
+            </div>
+            <div class="dashboard-card safe" data-aos="fade-up" data-aos-delay="400">
+                <div class="dashboard-label">Low Risk</div>
+                <div class="dashboard-value" id="lowRisk">0</div>
+                <div class="dashboard-status status-safe">Events</div>
+            </div>
+        </div>
+        <div class="card" data-aos="fade-up">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Date</th>
+                        <th>Event Type</th>
+                        <th>Risk Level</th>
+                        <th>Details</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody id="logsTableBody">
+                    <tr>
+                        <td colspan="6" style="text-align: center; padding: var(--spacing-lg); color: var(--medium-gray);">
+                            No events found. Start monitoring to generate logs.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="display: flex; justify-content: center; gap: var(--spacing-sm); margin-top: var(--spacing-md);">
+            <button class="btn btn-secondary" onclick="previousPage()" id="prevBtn" disabled>Previous</button>
+            <span style="display: flex; align-items: center; padding: 0 var(--spacing-md);">
+                Page <span id="currentPage">1</span> of <span id="totalPages">1</span>
+            </span>
+            <button class="btn btn-secondary" onclick="nextPage()" id="nextBtn" disabled>Next</button>
+        </div>
+    </section>
+    <section class="section" style="background: var(--light-gray); padding: var(--spacing-xl) var(--spacing-md); border-radius: 12px;">
+        <div class="section-header">
+            <h2 class="section-title">Analytics Overview</h2>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="card" data-aos="fade-up">
+                <h3 class="card-title">Event Distribution</h3>
+                <p class="card-description">
+                    Visual breakdown of event types and risk levels over selected time period. 
+                    Helps identify patterns and areas requiring attention.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <h3 class="card-title">Time-Based Analysis</h3>
+                <p class="card-description">
+                    Analysis of events by time of day, day of week, and duration. Identifies 
+                    peak risk periods and temporal patterns.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <h3 class="card-title">Trend Analysis</h3>
+                <p class="card-description">
+                    Long-term trends showing improvement or deterioration in driver behavior 
+                    over extended periods.
+                </p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Safe Drive Alert System</h4>
+                <p>National Road Safety Monitoring Platform</p>
+                <p>Ensuring safer roads through advanced technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="about.html">About the System</a>
+                <a href="technology.html">Technology</a>
+                <a href="features.html">Features</a>
+                <a href="monitoring.html">Live Monitoring</a>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="reports.html">Reports & Logs</a>
+                <a href="contact.html">Request Access</a>
+                <a href="contact.html">Contact Support</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@safedrivealert.gov</p>
+                <p>Phone: +1 (800) SAFE-DRIVE</p>
+                <p>Emergency: 24/7 Monitoring</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Safe Drive Alert System. All rights reserved. | National Road Safety Authority</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/reports.js"></script>
+</body>
+</html>

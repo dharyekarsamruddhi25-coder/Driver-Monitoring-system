@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="nav-logo-icon">SD</div>
+                <span>Safe Drive Alert System</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="technology.html">Technology</a></li>
+                <li><a href="features.html" class="active">Features</a></li>
+                <li><a href="monitoring.html">Live Monitoring</a></li>
+                <li><a href="reports.html">Reports & Logs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Request Access</a>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 400px; margin-top: 70px;">
+        <div class="hero-content">
+            <h1 class="hero-title">System Features</h1>
+            <p class="hero-subtitle">Comprehensive Driver Safety Monitoring Capabilities</p>
+        </div>
+    </section>
+
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Core Detection Features</h2>
+            <p class="section-subtitle">
+                Advanced AI-powered monitoring capabilities for comprehensive driver safety
+            </p>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">😴</div>
+                <h3 class="feature-title">Driver Drowsiness Detection</h3>
+                <p class="feature-description">
+                    <strong>Eye Closure Monitoring:</strong> Continuous tracking of eye aspect ratio (EAR) 
+                    to detect prolonged eye closure indicating drowsiness or fatigue.<br><br>
+                    <strong>Yawning Detection:</strong> Identifies yawning patterns through mouth opening 
+                    analysis and frequency tracking.<br><br>
+                    <strong>Head Nodding:</strong> Monitors head movement patterns to detect micro-sleep 
+                    episodes and loss of attention.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">📱</div>
+                <h3 class="feature-title">Distraction Detection</h3>
+                <p class="feature-description">
+                    <strong>Mobile Phone Usage:</strong> Detects when drivers are using mobile devices 
+                    through hand position and head orientation analysis.<br><br>
+                    <strong>Eating/Drinking:</strong> Identifies eating or drinking activities that 
+                    compromise driving attention.<br><br>
+                    <strong>Other Distractions:</strong> Monitors for various inattention patterns 
+                    that pose safety risks.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">🧭</div>
+                <h3 class="feature-title">Head Pose Detection</h3>
+                <p class="feature-description">
+                    <strong>3D Head Orientation:</strong> Real-time tracking of head pitch, yaw, and roll 
+                    angles to determine driver focus direction.<br><br>
+                    <strong>Gaze Estimation:</strong> Analyzes head orientation to infer where the driver 
+                    is looking.<br><br>
+                    <strong>Attention Monitoring:</strong> Detects when driver attention deviates from 
+                    the road ahead.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">📹</div>
+                <h3 class="feature-title">Real-Time Camera Monitoring</h3>
+                <p class="feature-description">
+                    <strong>Live Video Processing:</strong> Continuous analysis of camera feed with 
+                    30 FPS processing capability.<br><br>
+                    <strong>Low Latency:</strong> Sub-150ms delay from detection to alert generation.<br><br>
+                    <strong>Multi-Camera Support:</strong> Capable of processing multiple camera feeds 
+                    simultaneously for comprehensive monitoring.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">📊</div>
+                <h3 class="feature-title">Event Logging System</h3>
+                <p class="feature-description">
+                    <strong>CSV-Based Storage:</strong> All events recorded in structured CSV format 
+                    with timestamps and metadata.<br><br>
+                    <strong>Comprehensive Data:</strong> Logs include event type, severity, timestamps, 
+                    and contextual information.<br><br>
+                    <strong>Export Capabilities:</strong> Easy data export for analysis and reporting.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">⚠️</div>
+                <h3 class="feature-title">Risk Level Indicators</h3>
+                <p class="feature-description">
+                    <strong>Three-Tier Classification:</strong> Events categorized as Low, Medium, or High 
+                    risk based on severity and context.<br><br>
+                    <strong>Contextual Assessment:</strong> Risk levels determined by combining multiple 
+                    detection signals and temporal patterns.<br><br>
+                    <strong>Alert Prioritization:</strong> High-risk events trigger immediate alerts 
+                    with appropriate urgency levels.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-gray); padding: var(--spacing-xl) var(--spacing-md); border-radius: 12px;">
+        <div class="section-header">
+            <h2 class="section-title">Additional Capabilities</h2>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Time-Based Alerts</h3>
+                <p class="card-description">
+                    Intelligent alert system that considers time of day, duration of events, and 
+                    cumulative risk factors to generate contextually appropriate warnings.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Historical Analysis</h3>
+                <p class="card-description">
+                    Comprehensive reporting system that tracks driver behavior patterns over time, 
+                    enabling trend analysis and long-term safety assessment.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Customizable Thresholds</h3>
+                <p class="card-description">
+                    Configurable sensitivity settings allowing administrators to adjust detection 
+                    thresholds based on specific use cases and requirements.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Multi-User Dashboard</h3>
+                <p class="card-description">
+                    Web-based interface supporting multiple concurrent users with role-based access 
+                    control and real-time monitoring capabilities.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">API Integration</h3>
+                <p class="card-description">
+                    RESTful API for integration with existing fleet management systems, allowing 
+                    seamless data exchange and workflow automation.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Privacy Compliance</h3>
+                <p class="card-description">
+                    Built-in privacy controls ensuring compliance with data protection regulations, 
+                    with options for anonymization and secure data handling.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Detection Accuracy</h2>
+        </div>
+        <div class="dashboard-grid" data-aos="zoom-in">
+            <div class="dashboard-card safe" data-aos="fade-up" data-aos-delay="100">
+                <div class="dashboard-label">Drowsiness Detection</div>
+                <div class="dashboard-value">98.2</div>
+                <div class="dashboard-status status-safe">% Accuracy</div>
+            </div>
+            <div class="dashboard-card safe" data-aos="fade-up" data-aos-delay="100">
+                <div class="dashboard-label">Distraction Detection</div>
+                <div class="dashboard-value">96.8</div>
+                <div class="dashboard-status status-safe">% Accuracy</div>
+            </div>
+            <div class="dashboard-card safe" data-aos="fade-up" data-aos-delay="100">
+                <div class="dashboard-label">Head Pose Estimation</div>
+                <div class="dashboard-value">97.5</div>
+                <div class="dashboard-status status-safe">% Accuracy</div>
+            </div>
+            <div class="dashboard-card safe" data-aos="fade-up" data-aos-delay="100">
+                <div class="dashboard-label">Overall System</div>
+                <div class="dashboard-value">97.8</div>
+                <div class="dashboard-status status-safe">% Accuracy</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Safe Drive Alert System</h4>
+                <p>National Road Safety Monitoring Platform</p>
+                <p>Ensuring safer roads through advanced technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="about.html">About the System</a>
+                <a href="technology.html">Technology</a>
+                <a href="features.html">Features</a>
+                <a href="monitoring.html">Live Monitoring</a>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="reports.html">Reports & Logs</a>
+                <a href="contact.html">Request Access</a>
+                <a href="contact.html">Contact Support</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@safedrivealert.gov</p>
+                <p>Phone: +1 (800) SAFE-DRIVE</p>
+                <p>Emergency: 24/7 Monitoring</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Safe Drive Alert System. All rights reserved. | National Road Safety Authority</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

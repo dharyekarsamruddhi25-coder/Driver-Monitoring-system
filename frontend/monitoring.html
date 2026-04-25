@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Driver Monitoring</title>
+
+<style>
+
+body{
+    margin:0;
+    background:black;
+    font-family:Arial, Helvetica, sans-serif;
+    overflow:hidden;
+}
+#camera-feed{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    object-fit:cover;
+}
+#info-panel{
+    position:absolute;
+    top:20px;
+    left:20px;
+    background:rgba(0,0,0,0.5);
+    color:white;
+    padding:15px 20px;
+    border-radius:10px;
+    font-size:18px;
+}
+#alert-banner{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    text-align:center;
+    padding:15px;
+    font-size:24px;
+    font-weight:bold;
+    color:white;
+    background:red;
+    display:none;
+}
+
+</style>
+
+</head>
+
+<body>
+<div id="alert-banner">
+⚠ DRIVER ALERT
+</div>
+<img id="camera-feed"/>
+
+<div id="info-panel">
+
+<div>EAR: <span id="ear-value">0</span></div>
+
+<div>Pitch: <span id="pitch-value">0</span></div>
+
+<div>Yaw: <span id="yaw-value">0</span></div>
+
+<div>State: <span id="state-value">-</span></div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

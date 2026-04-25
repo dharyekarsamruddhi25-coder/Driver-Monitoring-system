@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Safe Drive Alert System</h1>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="monitoring.html">Monitoring</a>
+        <a href="history.html">History</a>
+        <a href="settings.html">Settings</a>
+    </nav>
+
+    <main>
+        <section class="dashboard-section" data-aos="fade-up">
+            <h2 class="section-title">Dashboard</h2>
+            
+            <div class="dashboard-grid" data-aos="fade-up">
+                <div class="dashboard-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Current Speed</h3>
+                    <div class="speed-display">
+                        <span id="speed" class="speed-value">0</span>
+                        <span class="speed-unit">km/h</span>
+                    </div>
+                    <button onclick="simulateSpeed()" class="action-button">Simulate Speed</button>
+                </div>
+
+                <div class="dashboard-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Status</h3>
+                    <div class="status-display">
+                        <span id="status" class="safe status-badge">SAFE</span>
+                    </div>
+                    <div class="status-indicator">
+                        <div class="indicator-dot safe-dot"></div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card alert-card">
+                    <h3>Alerts</h3>
+                    <div id="alertBox" class="alert-box">No alerts</div>
+                </div>
+            </div>
+
+            <div class="dashboard-chart" data-aos="fade-up">
+                <h3>Speed Over Time</h3>
+                <div class="chart-container">
+                    <canvas id="speedChart" width="800" height="200"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Academic Project | Safe Drive Alert System</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/simulation.js"></script>
+    <script src="js/alerts.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

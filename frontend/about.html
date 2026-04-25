@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the System - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="nav-logo-icon">SD</div>
+                <span>Safe Drive Alert System</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="technology.html">Technology</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="monitoring.html">Live Monitoring</a></li>
+                <li><a href="reports.html">Reports & Logs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Request Access</a>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 400px; margin-top: 70px;">
+        <div class="hero-content">
+            <h1 class="hero-title">About the System</h1>
+            <p class="hero-subtitle">Comprehensive Road Safety Monitoring Solution</p>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Our Mission</h2>
+        </div>
+        <div class="card" data-aos="fade-up">
+            <p style="font-size: 1.1rem; line-height: 1.8; color: var(--dark-gray);">
+                The Safe Drive Alert System represents a significant advancement in road safety technology, 
+                designed to protect lives and reduce traffic accidents through real-time driver monitoring 
+                and intelligent risk assessment. As a national road safety initiative, our system leverages 
+                cutting-edge artificial intelligence and machine learning to create a comprehensive safety 
+                net for drivers across the nation.
+            </p>
+            <p style="font-size: 1.1rem; line-height: 1.8; color: var(--dark-gray); margin-top: var(--spacing-md);">
+                Our mission is to create safer roadways by providing authorities, fleet managers, and 
+                individual drivers with actionable insights into driver behavior, enabling proactive 
+                intervention before accidents occur.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-gray); padding: var(--spacing-xl) var(--spacing-md); border-radius: 12px;">
+        <div class="section-header">
+            <h2 class="section-title">System Overview</h2>
+            <p class="section-subtitle">
+                A comprehensive monitoring platform with multiple detection capabilities
+            </p>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">🎯</div>
+                <h3 class="feature-title">Purpose</h3>
+                <p class="feature-description">
+                    To monitor driver behavior in real-time using advanced computer vision and machine 
+                    learning technologies, detecting potential safety risks and generating immediate alerts 
+                    to prevent accidents.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">🔬</div>
+                <h3 class="feature-title">Technology Foundation</h3>
+                <p class="feature-description">
+                    Built on OpenCV for image processing, MediaPipe for facial landmark detection, and 
+                    custom-trained machine learning models for behavior analysis and risk assessment.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">📈</div>
+                <h3 class="feature-title">Data Management</h3>
+                <p class="feature-description">
+                    Comprehensive event logging system that records all detected incidents with timestamps, 
+                    risk levels, and detailed metadata in CSV format for analysis and reporting.
+                </p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">⚡</div>
+                <h3 class="feature-title">Real-Time Processing</h3>
+                <p class="feature-description">
+                    Low-latency video processing pipeline capable of analyzing driver behavior in real-time 
+                    with minimal delay, ensuring immediate response to detected risks.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Key System Components</h2>
+        </div>
+        <div class="process-flow" data-aos="fade-up">
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">1</div>
+                <h4 class="process-title">Video Capture</h4>
+                <p>Continuous camera feed monitoring driver behavior</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">2</div>
+                <h4 class="process-title">Image Processing</h4>
+                <p>OpenCV-based frame analysis and preprocessing</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">3</div>
+                <h4 class="process-title">Feature Detection</h4>
+                <p>MediaPipe facial landmarks and pose estimation</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">4</div>
+                <h4 class="process-title">ML Analysis</h4>
+                <p>Trained models analyze behavior patterns</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">5</div>
+                <h4 class="process-title">Risk Assessment</h4>
+                <p>Classification into Low/Medium/High risk levels</p>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">6</div>
+                <h4 class="process-title">Alert & Logging</h4>
+                <p>Immediate alerts and event recording</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-gray); padding: var(--spacing-xl) var(--spacing-md); border-radius: 12px;">
+        <div class="section-header">
+            <h2 class="section-title">Application Areas</h2>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="card" data-aos="fade-up">
+                <h3 class="card-title">Fleet Management</h3>
+                <p class="card-description">
+                    Monitor commercial vehicle fleets to ensure driver safety compliance, reduce insurance 
+                    costs, and maintain operational standards.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <h3 class="card-title">Public Transportation</h3>
+                <p class="card-description">
+                    Enhance safety in buses, trains, and other public transport systems by monitoring 
+                    operator alertness and attention.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <h3 class="card-title">Personal Vehicles</h3>
+                <p class="card-description">
+                    Provide individual drivers with real-time feedback on their driving behavior and 
+                    alert them to potential safety risks.
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <h3 class="card-title">Research & Development</h3>
+                <p class="card-description">
+                    Support academic and industry research in road safety, driver behavior analysis, 
+                    and accident prevention strategies.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Safe Drive Alert System</h4>
+                <p>National Road Safety Monitoring Platform</p>
+                <p>Ensuring safer roads through advanced technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="about.html">About the System</a>
+                <a href="technology.html">Technology</a>
+                <a href="features.html">Features</a>
+                <a href="monitoring.html">Live Monitoring</a>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="reports.html">Reports & Logs</a>
+                <a href="contact.html">Request Access</a>
+                <a href="contact.html">Contact Support</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@safedrivealert.gov</p>
+                <p>Phone: +1 (800) SAFE-DRIVE</p>
+                <p>Emergency: 24/7 Monitoring</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Safe Drive Alert System. All rights reserved. | National Road Safety Authority</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

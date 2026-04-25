@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Safe Drive Alert System</h1>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="monitoring.html">Monitoring</a>
+        <a href="history.html" class="active">History</a>
+        <a href="settings.html">Settings</a>
+    </nav>
+
+    <main>
+        <section class="history-section" data-aos="fade-up">
+            <h2 class="section-title">Driving History</h2>
+            <p class="section-description">View all recorded driving events and incidents</p>
+
+            <div class="history-controls" data-aos="fade-up">
+                <button onclick="clearHistory()" class="action-button">Clear History</button>
+                <button onclick="exportHistory()" class="action-button">Export Data</button>
+            </div>
+
+            <div class="history-table-container" data-aos="fade-up">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Date</th>
+                            <th>Event</th>
+                            <th>Severity</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyTable">
+                        <tr>
+                            <td colspan="5" class="no-data">No events recorded yet</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="history-stats" data-aos="fade-up">
+                <div class="stat-item">
+                    <span class="stat-label">Total Events:</span>
+                    <span class="stat-value" id="totalEvents">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Warnings:</span>
+                    <span class="stat-value warning" id="warningCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Dangers:</span>
+                    <span class="stat-value danger" id="dangerCount">0</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Academic Project | Safe Drive Alert System</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/history.js"></script>
+    <script src="js/history-page.js"></script>
+</body>
+</html>

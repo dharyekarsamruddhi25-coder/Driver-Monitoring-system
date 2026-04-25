@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Request Access - Safe Drive Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="nav-logo-icon">SD</div>
+                <span>Safe Drive Alert System</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="technology.html">Technology</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="monitoring.html">Live Monitoring</a></li>
+                <li><a href="reports.html">Reports & Logs</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Request Access</a>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 400px; margin-top: 70px;">
+        <div class="hero-content">
+            <h1 class="hero-title">Request Access</h1>
+            <p class="hero-subtitle">Get Started with Safe Drive Alert System</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Request System Access</h2>
+            <p class="section-subtitle">
+                Fill out the form below to request access to the Safe Drive Alert System
+            </p>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <form id="accessForm" onsubmit="submitRequest(event)">
+                    <div class="form-group">
+                        <label class="form-label">Full Name *</label>
+                        <input type="text" class="form-input" id="fullName" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Organization *</label>
+                        <input type="text" class="form-input" id="organization" required placeholder="Enter organization name">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email Address *</label>
+                        <input type="email" class="form-input" id="email" required placeholder="your.email@organization.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Phone Number *</label>
+                        <input type="tel" class="form-input" id="phone" required placeholder="+1 (555) 123-4567">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Use Case *</label>
+                        <select class="form-select" id="useCase" required>
+                            <option value="">Select use case</option>
+                            <option value="fleet">Fleet Management</option>
+                            <option value="public_transport">Public Transportation</option>
+                            <option value="personal">Personal Vehicle</option>
+                            <option value="research">Research & Development</option>
+                            <option value="government">Government Agency</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Number of Vehicles</label>
+                        <input type="number" class="form-input" id="vehicleCount" min="1" placeholder="Enter number of vehicles">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Additional Information</label>
+                        <textarea class="form-textarea" id="additionalInfo" placeholder="Provide any additional information about your requirements or use case"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display: flex; align-items: center; gap: var(--spacing-xs);">
+                            <input type="checkbox" required>
+                            <span>I agree to the terms and conditions and privacy policy *</span>
+                        </label>
+                    </div>
+
+                    <div style="display: flex; gap: var(--spacing-sm); margin-top: var(--spacing-md);">
+                        <button type="submit" class="btn btn-primary" style="flex: 1;">Submit Request</button>
+                        <button type="reset" class="btn btn-secondary" style="flex: 1;">Reset Form</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-gray); padding: var(--spacing-xl) var(--spacing-md); border-radius: 12px;">
+        <div class="section-header">
+            <h2 class="section-title">Contact Information</h2>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">General Inquiries</h3>
+                <p class="card-description">
+                    <strong>Email:</strong> info@safedrivealert.gov<br>
+                    <strong>Phone:</strong> +1 (800) SAFE-DRIVE<br>
+                    <strong>Hours:</strong> Monday - Friday, 8:00 AM - 6:00 PM EST
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Technical Support</h3>
+                <p class="card-description">
+                    <strong>Email:</strong> support@safedrivealert.gov<br>
+                    <strong>Phone:</strong> +1 (800) SAFE-TECH<br>
+                    <strong>Hours:</strong> 24/7 Emergency Support Available
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Sales & Partnerships</h3>
+                <p class="card-description">
+                    <strong>Email:</strong> sales@safedrivealert.gov<br>
+                    <strong>Phone:</strong> +1 (800) SAFE-SALE<br>
+                    <strong>Hours:</strong> Monday - Friday, 9:00 AM - 5:00 PM EST
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Emergency Contact</h3>
+                <p class="card-description">
+                    <strong>Hotline:</strong> +1 (800) SAFE-911<br>
+                    <strong>Available:</strong> 24/7 Emergency Response<br>
+                    <strong>For:</strong> Critical system issues only
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" data-aos="fade-up">
+        <div class="section-header">
+            <h2 class="section-title">Office Locations</h2>
+        </div>
+        <div class="card-grid" data-aos="fade-up">
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Headquarters</h3>
+                <p class="card-description">
+                    National Road Safety Authority<br>
+                    1234 Safety Boulevard<br>
+                    Washington, DC 20001<br>
+                    United States
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Regional Office - West</h3>
+                <p class="card-description">
+                    5678 Technology Drive<br>
+                    San Francisco, CA 94102<br>
+                    United States
+                </p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="card-title">Regional Office - East</h3>
+                <p class="card-description">
+                    9012 Innovation Way<br>
+                    Boston, MA 02101<br>
+                    United States
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Safe Drive Alert System</h4>
+                <p>National Road Safety Monitoring Platform</p>
+                <p>Ensuring safer roads through advanced technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="about.html">About the System</a>
+                <a href="technology.html">Technology</a>
+                <a href="features.html">Features</a>
+                <a href="monitoring.html">Live Monitoring</a>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="reports.html">Reports & Logs</a>
+                <a href="contact.html">Request Access</a>
+                <a href="contact.html">Contact Support</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@safedrivealert.gov</p>
+                <p>Phone: +1 (800) SAFE-DRIVE</p>
+                <p>Emergency: 24/7 Monitoring</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Safe Drive Alert System. All rights reserved. | National Road Safety Authority</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
